@@ -2,6 +2,10 @@
 
 A modern visitor statistics dashboard card designed using HTML and CSS.
 
+## Live Demo
+
+https://najiruddinbd.github.io/visitor-statistics-dashboard/
+
 ## About the Project
 
 This project is a simple dashboard card that displays website visitor statistics in a clean and modern layout. It includes current visitors, page views, unique visitors, and a Launch LiveView button.
@@ -27,11 +31,9 @@ This project is a simple dashboard card that displays website visitor statistics
 ## Project Structure
 
 ```text
-visitor-statistics-dashboard/
-│
-├── index.html
-├── style.css
-└── README.md
+index.html
+style.css
+README.md
 ```
 
 ## Dashboard Information
