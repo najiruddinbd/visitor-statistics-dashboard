@@ -1,0 +1,136 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    min-height: 100vh;
+    background-color: #0b0b0b;
+}
+
+.main-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.sub-container {
+    background-color: #181818;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    padding: 40px 60px;
+    gap: 30px;
+    border-radius: 6px;
+}
+
+.container-one {
+    background-color: #7000FF;
+    padding: 45px 40px 45px 25px;
+    border: none;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    flex: 1;
+
+    span {
+        color: white;
+        font-size: 46px;
+        font-weight: 800;
+    }
+
+    p {
+        color: rgb(233, 230, 230);
+        font-size: 20px;
+        font-weight: 500;
+    }
+}
+
+.container-two {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    padding: 45px 35px;
+    border: 1px solid rgb(70, 70, 70);
+    border-radius: 10px;
+    flex: 3;
+    gap: 50px;
+
+    .icon-box-one {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        color: white;
+        line-height: 1.4;
+
+        i {
+            color: #7000FF;
+            font-size: 32px;
+            flex-shrink: 0;
+        }
+
+        span {
+            display: block;
+            font-size: 38px;
+            font-weight: 700;
+        }
+
+        p {
+            font-size: 16px;
+            color: rgb(210, 210, 210);
+        }
+    }
+
+    .icon-box-two {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        color: white;
+        line-height: 1.4;
+
+        i {
+            color: #7000FF;
+            font-size: 32px;
+            flex-shrink: 0;
+        }
+
+        span {
+            display: block;
+            font-size: 38px;
+            font-weight: 700;
+        }
+
+        p {
+            font-size: 16px;
+            color: rgb(210, 210, 210);
+        }
+    }
+}
+
+.container-three {
+    padding: 5px;
+    flex: 1.5;
+
+    button {
+        background-color: #7000FF;
+        color: white;
+        padding: 12px 24px;
+        font-size: 16px;
+        font-weight: 700;
+        border: none;
+        border-radius: 10px;
+        cursor: pointer;
+    }
+
+    p {
+        color: rgb(140, 140, 140);
+        font-size: 14px;
+        line-height: 1.4;
+        margin-top: 12px;
+    }
+}
